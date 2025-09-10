@@ -1,0 +1,76 @@
+/* Fondo */
+body {
+  background: linear-gradient(135deg, #f0f4f8, #e6ebf0);
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Recuadro único para login/registro */
+.auth-container {
+  background: white;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  border-radius: 10px;
+  padding: 40px;
+  width: 350px;
+  text-align: center;
+}
+
+/* Título */
+.auth-container h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Inputs */
+.auth-container form input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.auth-container form input:focus {
+  border-color: #0078d4;
+  box-shadow: 0 0 3px rgba(0, 120, 212, 0.5);
+  outline: none;
+}
+
+/* Botones */
+.auth-container form button,
+.auth-container button {
+  width: 100%;
+  padding: 12px;
+  background: #0078d4;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  margin-top: 8px;
+}
+
+.auth-container form button:hover,
+.auth-container button:hover {
+  background: #005a9e;
+}
+
+/* Botón secundario */
+.auth-container button:last-of-type {
+  background: #e6e6e6;
+  color: #333;
+}
+
+.auth-container button:last-of-type:hover {
+  background: #d0d0d0;
+}
